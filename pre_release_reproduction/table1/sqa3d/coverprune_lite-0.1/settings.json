@@ -1,0 +1,36 @@
+{
+  "table": "table1",
+  "task": "sqa3d",
+  "split": "test",
+  "backend": "gs_reasoner",
+  "model": "ymccccc/GS-Reasoner",
+  "video_root": "data/processed_data",
+  "selection": {
+    "method": "coverprune_lite",
+    "keep_ratio": 0.1,
+    "weighted": false,
+    "geo_alpha": 0.0,
+    "neighbors_scale": null,
+    "clamp": [
+      0.0,
+      1.0
+    ],
+    "anchor_eps": 1e-06,
+    "log_domain": false,
+    "sinkhorn_eps": 0.05,
+    "sinkhorn_iters": 300,
+    "sinkhorn_tol": 0.0001
+  },
+  "limit": null,
+  "seed": 42,
+  "sample_count": 3519,
+  "frames": 32,
+  "max_new_tokens": 512,
+  "questions_sha256": "4048ae9fca66dcdd341666964783efd98b53027d425e3be8d98b16842fcea25b",
+  "versions": {
+    "torch": "2.4.0+cu124",
+    "transformers": "4.40.0.dev0",
+    "flash-attn": "2.8.3",
+    "numpy": "1.26.4"
+  }
+}

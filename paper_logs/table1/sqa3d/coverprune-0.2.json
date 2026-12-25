@@ -1,0 +1,34 @@
+{
+  "input_file": "results-0223/sqa3d/GS-Reasoner_cprs_select_mode_optimal_transport_cprs_ot_target_weight_mode_uniform_cprs_keep_ratio_0.2.jsonl",
+  "num_samples": 3519,
+  "metrics": {
+    "all": {
+      "accuracy": 59.70446149474282,
+      "count": 3519
+    },
+    "what": {
+      "accuracy": 52.74629468177855,
+      "count": 1147
+    },
+    "which": {
+      "accuracy": 48.717948717948715,
+      "count": 351
+    },
+    "can": {
+      "accuracy": 70.11834319526628,
+      "count": 338
+    },
+    "is": {
+      "accuracy": 74.69325153374233,
+      "count": 652
+    },
+    "how": {
+      "accuracy": 58.06451612903226,
+      "count": 465
+    },
+    "others": {
+      "accuracy": 58.48056537102474,
+      "count": 566
+    }
+  }
+}

@@ -1,0 +1,56 @@
+CoverPrune
+Coverage-Driven Token Pruning for 3D VLMs via Optimal Transport
+
+This repository contains inference and evaluation code adapted from the following
+projects. The code is distributed under the Apache License 2.0 (see LICENSE),
+except where the source files carry a separate license.
+
+GS-Reasoner
+https://github.com/WU-CVGL/GS-Reasoner
+Local worktree GS-Reasoner-0212, base revision b480c68d84a93ca591a0daaad351f8403c9177d9.
+The CoverPrune selectors, GS-Reasoner adapter, 3D inputs, prompts and scoring
+were extracted or reimplemented from the local evaluation code. Local changes
+are included in the source fingerprints in docs/sources.sha256.
+
+VLM-3R
+https://github.com/VITA-Group/VLM-3R
+Local worktree VLM-3R, base revision b7b5f5a929c35529f2a31daba21f3aaa10c4abf8.
+The cross-attention fusion block, spatial interface, group selection,
+transport, prompts and VSI evaluation were adapted for this inference path.
+
+Sonata / Pointcept
+https://github.com/facebookresearch/sonata
+Copyright (c) Meta Platforms, Inc. and affiliates.
+The Point Transformer V3 inference encoder and spatial serialization routines
+in backends/gs_reasoner/sonata were adapted from the copy in GS-Reasoner.
+Original author and copyright notices are retained in individual files.
+
+The VSI-Bench scoring conventions follow the benchmark implementation in
+the two evaluation worktrees. The METEOR interface follows the COCO caption
+evaluation wrapper by Xinlei Chen. Java and METEOR data come from external
+dependencies. No weights, datasets, CUT3R source, or CUT3R checkpoints are
+distributed here. They are subject to their own terms. The external CUT3R
+checkout uses CC BY-NC-SA 4.0.
+
+The following MIT notice applies to the Z-order code in
+backends/gs_reasoner/sonata/serialization/z_order.py.
+
+Copyright (c) 2022 Peng-Shuai Wang <wangps@hotmail.com>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

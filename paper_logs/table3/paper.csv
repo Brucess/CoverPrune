@@ -1,0 +1,6 @@
+method,keep_ratio,overall,object_counting,object_abs_distance,object_size_estimation,room_size_estimation,object_rel_distance,object_rel_direction,route_planning,obj_appearance_order
+vanilla,1,60.90,70.20,49.40,69.20,67.10,65.40,80.50,45.40,40.10
+coverprune,0.1,54.69,64.90,43.30,65.38,56.25,54.65,71.75,45.88,35.44
+coverprune_lite,0.1,54.74,65.54,43.20,64.91,56.94,54.51,70.24,44.85,37.70
+coverprune,0.05,51.28,63.66,39.80,64.07,51.98,52.39,61.90,42.27,34.14
+coverprune_lite,0.05,51.56,64.04,40.53,64.84,53.19,51.41,60.25,43.30,34.95

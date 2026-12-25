@@ -1,0 +1,13 @@
+name: coverprune-vlm3r
+channels:
+  - nvidia/label/cuda-12.1.1
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - pip
+  - git
+  # Build the external CUT3R cuRoPE extension against the PyTorch CUDA version.
+  - cuda-nvcc=12.1.105
+  - cuda-cudart-dev=12.1.105
+  - cuda-cccl=12.1.109

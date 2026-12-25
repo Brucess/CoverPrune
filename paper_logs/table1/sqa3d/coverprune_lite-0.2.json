@@ -1,0 +1,34 @@
+{
+  "input_file": "results-0223/sqa3d/GS-Reasoner_cprs_select_mode_group_fuse_cprs_group_fuse_anchor_method_score_cprs_keep_ratio_0.2.jsonl",
+  "num_samples": 3519,
+  "metrics": {
+    "all": {
+      "accuracy": 58.368854788292126,
+      "count": 3519
+    },
+    "what": {
+      "accuracy": 51.17698343504795,
+      "count": 1147
+    },
+    "which": {
+      "accuracy": 49.572649572649574,
+      "count": 351
+    },
+    "can": {
+      "accuracy": 70.71005917159763,
+      "count": 338
+    },
+    "is": {
+      "accuracy": 72.08588957055214,
+      "count": 652
+    },
+    "how": {
+      "accuracy": 55.91397849462365,
+      "count": 465
+    },
+    "others": {
+      "accuracy": 57.243816254416956,
+      "count": 566
+    }
+  }
+}

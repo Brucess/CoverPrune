@@ -1,0 +1,124 @@
+{
+    "results": {
+        "vsibench": {
+            "alias": "vsibench",
+            "vsibench_score,none": {
+                "overall": 51.56250630717424,
+                "object_counting_MRA:.5:.95:.05": 64.0353982300885,
+                "object_abs_distance_MRA:.5:.95:.05": 40.52757793764988,
+                "object_size_estimation_MRA:.5:.95:.05": 64.8373557187828,
+                "room_size_estimation_MRA:.5:.95:.05": 53.19444444444446,
+                "object_rel_distance_accuracy": 51.40845070422535,
+                "object_rel_direction_accuracy": 60.24639803935834,
+                "route_planning_accuracy": 43.29896907216495,
+                "obj_appearance_order_accuracy": 34.95145631067961,
+                "tabulated_keys": "overall, object_counting_MRA:.5:.95:.05, object_abs_distance_MRA:.5:.95:.05, object_size_estimation_MRA:.5:.95:.05, room_size_estimation_MRA:.5:.95:.05, object_rel_distance_accuracy, object_rel_direction_accuracy, route_planning_accuracy, obj_appearance_order_accuracy",
+                "tabulated_results": "51.563, 64.035, 40.528, 64.837, 53.194, 51.408, 60.246, 43.299, 34.951"
+            },
+            "vsibench_score_stderr,none": "N/A"
+        }
+    },
+    "group_subtasks": {
+        "vsibench": []
+    },
+    "configs": {
+        "vsibench": {
+            "task": "vsibench",
+            "dataset_path": "nyu-visionx/VSI-Bench",
+            "dataset_kwargs": {
+                "token": true
+            },
+            "test_split": "test",
+            "full_docs": false,
+            "process_results_use_image": false,
+            "process_docs": "<function process_docs at 0x7f0d7cc23be0>",
+            "doc_to_visual": "<function vsibench_doc_to_visual at 0x7f0d7c3343a0>",
+            "doc_to_text": "<function vsibench_doc_to_text at 0x7f0d7c334af0>",
+            "doc_to_target": "ground_truth",
+            "process_results": "<function vsibench_process_results at 0x7f0d7c335900>",
+            "description": "",
+            "target_delimiter": " ",
+            "fewshot_delimiter": "\n\n",
+            "num_fewshot": 0,
+            "metric_list": [
+                {
+                    "metric": "vsibench_score",
+                    "aggregation": "<function vsibench_aggregate_results at 0x7f0d7c336440>",
+                    "higher_is_better": true
+                }
+            ],
+            "output_type": "generate_until",
+            "generation_kwargs": {
+                "max_new_tokens": 16,
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "num_beams": 1,
+                "do_sample": false,
+                "until": [
+                    "\n\n"
+                ]
+            },
+            "repeats": 1,
+            "should_decontaminate": false,
+            "metadata": [
+                {
+                    "version": 0.0
+                }
+            ],
+            "lmms_eval_specific_kwargs": {
+                "default": {
+                    "pre_prompt": "",
+                    "mca_post_prompt": "Answer with the option's letter from the given choices directly.",
+                    "na_post_prompt": "Please answer the question using a single word or phrase."
+                },
+                "gemini_api": {
+                    "pre_prompt": "",
+                    "mca_post_prompt": "Answer with the option's letter from the given choices directly.",
+                    "na_post_prompt": "Do not response anything other than a single number!"
+                },
+                "gpt4v": {
+                    "pre_prompt": "",
+                    "mca_post_prompt": "Answer with the option's letter from the given choices directly.",
+                    "na_post_prompt": "Do not response anything other than a single number!"
+                },
+                "pre_prompt": "",
+                "mca_post_prompt": "Answer with the option's letter from the given choices directly.",
+                "na_post_prompt": "Please answer the question using a single word or phrase."
+            }
+        }
+    },
+    "versions": {
+        "vsibench": "Yaml"
+    },
+    "n-shot": {
+        "vsibench": 0
+    },
+    "higher_is_better": {
+        "vsibench": {
+            "vsibench_score": true
+        }
+    },
+    "n-samples": {
+        "vsibench": {
+            "original": 5130,
+            "effective": 5130
+        }
+    },
+    "config": {
+        "model": "vlm_3r",
+        "model_args": "pretrained=Journey9ni/vlm-3r-llava-qwen2-lora,cprs_select_mode=group_fuse,use_gs_3d_loader=True,gs_3d_data_folder=<DATA_ROOT>/vggt_slam_processed_data,model_base=lmms-lab/LLaVA-NeXT-Video-7B-Qwen2,conv_template=qwen_1_5,max_frames_num=32,tok_debug_export_ply=false,cprs_keep_ratio=0.05,cprs_group_fuse_anchor_method=weighted_score,cprs_group_fuse_debug=true,cprs_group_morton_bits=10,cprs_group_fuse_anchor_group_count_mode=scaled,cprs_group_fuse_anchor_group_scale=1.0,cprs_group_fuse_anchor_feat_weight=1.0,cprs_group_fuse_anchor_dist_weight=1.0,cprs_group_fuse_anchor_time_weight=1.0,cprs_group_fuse_capacity_w_feat=1.0,cprs_group_fuse_capacity_w_geo=1.0,cprs_group_fuse_capacity_w_time=1.0,cprs_group_fuse_anchor_use_norm=true,cprs_group_fuse_anchor_use_adaptive_weight=false,cprs_group_fuse_anchor_eps=1e-12,cprs_group_fuse_weighted_morton_imp_chunk=256,cprs_group_fuse_weighted_morton_imp_knn_n=1.0,cprs_group_fuse_weight_score_clamp_lo_mult=0.2,cprs_group_fuse_weight_score_clamp_hi_mult=0.8",
+        "batch_size": "1",
+        "batch_sizes": [],
+        "device": null,
+        "use_cache": null,
+        "limit": null,
+        "bootstrap_iters": 100000,
+        "gen_kwargs": "",
+        "random_seed": 0,
+        "numpy_seed": 1234,
+        "torch_seed": 1234,
+        "fewshot_seed": 1234
+    },
+    "git_hash": "b7b5f5a",
+    "date": "0227_1526"
+}

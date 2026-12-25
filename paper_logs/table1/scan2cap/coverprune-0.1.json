@@ -1,0 +1,15 @@
+{
+  "input_file": "results-0223/scan2cap/GS-Reasoner_cprs_select_mode_optimal_transport_cprs_keep_ratio_0.1_cprs_ot_target_weight_mode_uniform_cprs_ot_capacity_w_feat_1.0_cprs_ot_capacity_w_geo_1.0_cprs_ot_capacity_w_time_1.0.jsonl",
+  "num_samples": 2068,
+  "metrics": {
+    "cider": 93.83531202510078,
+    "bleu": [
+      82.9528069857974,
+      71.75521912103787,
+      59.40063419234156,
+      48.85306373154572
+    ],
+    "meteor": 31.643944482461073,
+    "rouge": 70.62841613230958
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "table1": {
+    "backend": "gs_reasoner",
+    "tasks": ["scan2cap", "scanqa", "sqa3d"],
+    "frames": 32,
+    "max_new_tokens": 512,
+    "ratios": [0.2, 0.1],
+    "coverprune": {"weighted": false, "geo_alpha": 0},
+    "coverprune_lite": {"weighted": false, "anchor_eps": 1e-6}
+  },
+  "table2": {
+    "backend": "gs_reasoner",
+    "tasks": ["vsibench"],
+    "frames": 32,
+    "max_new_tokens": 8192,
+    "ratios": [0.2, 0.15, 0.1, 0.05],
+    "coverprune": {"weighted": true, "geo_alpha": 0, "neighbors_scale": null, "clamp": [0, 1]},
+    "coverprune_lite": {"weighted": true, "geo_alpha": 0, "neighbors_scale": null, "clamp": [0, 1], "anchor_eps": 1e-6}
+  },
+  "table3": {
+    "backend": "vlm3r",
+    "tasks": ["vsibench"],
+    "frames": 32,
+    "max_new_tokens": 16,
+    "ratios": [0.1, 0.05],
+    "coverprune": {"weighted": true, "log_domain": true, "geo_alpha": 20, "neighbors_scale": 1, "clamp": [0.2, 0.8]},
+    "coverprune_lite": {"weighted": true, "geo_alpha": 0, "neighbors_scale": 1, "clamp": [0.2, 0.8], "anchor_eps": 1e-12},
+    "overrides": {"coverprune": {"0.1": {"weighted": false}}}
+  }
+}

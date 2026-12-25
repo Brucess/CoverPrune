@@ -1,0 +1,17 @@
+{
+  "input_file": "results-0223/scanqa/GS-Reasoner_cprs_select_mode_group_fuse_cprs_group_fuse_anchor_method_score_cprs_keep_ratio_0.2.jsonl",
+  "num_samples": 4675,
+  "metrics": {
+    "count": 4675,
+    "cider": 104.69031173649337,
+    "bleu": [
+      48.841916256504476,
+      33.515369829798246,
+      24.414606216483232,
+      17.633621308729015
+    ],
+    "meteor": 20.3206361678563,
+    "rouge": 49.418489464903196,
+    "em": 0.29411764705882354
+  }
+}

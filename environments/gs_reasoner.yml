@@ -1,0 +1,9 @@
+name: coverprune-gs
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - git
+  - openjdk=17

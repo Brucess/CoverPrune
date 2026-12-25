@@ -1,0 +1,17 @@
+{
+  "input_file": "results-0223/scanqa/GS-Reasoner_cprs_select_mode_optimal_transport_cprs_ot_target_weight_mode_uniform_cprs_keep_ratio_0.2.jsonl",
+  "num_samples": 4675,
+  "metrics": {
+    "count": 4675,
+    "cider": 103.16736236879657,
+    "bleu": [
+      47.874207713993464,
+      32.377915922783906,
+      23.56757316960863,
+      16.992917514018973
+    ],
+    "meteor": 20.039626477732593,
+    "rouge": 48.86821380657809,
+    "em": 0.2954010695187166
+  }
+}

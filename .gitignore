@@ -1,0 +1,47 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+/build/
+/dist/
+.vscode/
+.idea/
+.DS_Store
+
+# Local data roots, including symlinks
+/data
+/datasets
+/models
+/checkpoints
+/third_party
+/ckpt*
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+*.bin
+
+# Evaluations, profiling and visualizations
+/outputs/
+/results*/
+/logs*/
+/vis_results/
+/cprs_vis*/
+/wandb/
+*.log
+*.jsonl.rank*
+*.ply
+*.zip
+
+# Keep raw predictions and machine-specific run files local
+/pre_release_reproduction/**/config.json
+/pre_release_reproduction/**/*.jsonl
+/pre_release_reproduction/**/.lock

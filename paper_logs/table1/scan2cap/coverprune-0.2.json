@@ -1,0 +1,15 @@
+{
+  "input_file": "results-0223/scan2cap/GS-Reasoner_cprs_select_mode_optimal_transport_cprs_ot_target_weight_mode_uniform_cprs_keep_ratio_0.2.jsonl",
+  "num_samples": 2068,
+  "metrics": {
+    "cider": 99.34851592005872,
+    "bleu": [
+      83.69419353027611,
+      72.65781911148179,
+      60.51016731517272,
+      50.09531193051354
+    ],
+    "meteor": 32.17900325126823,
+    "rouge": 71.17670744669276
+  }
+}

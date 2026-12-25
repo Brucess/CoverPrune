@@ -1,0 +1,15 @@
+{
+  "input_file": "results-0223/scan2cap/GS-Reasoner_cprs_select_mode_group_fuse_cprs_group_fuse_anchor_method_score_cprs_keep_ratio_0.2.jsonl",
+  "num_samples": 2068,
+  "metrics": {
+    "cider": 98.22088810992352,
+    "bleu": [
+      83.56067445201755,
+      72.49957058732602,
+      60.366499176497825,
+      49.94463492749126
+    ],
+    "meteor": 32.173468064835035,
+    "rouge": 71.16775041588426
+  }
+}

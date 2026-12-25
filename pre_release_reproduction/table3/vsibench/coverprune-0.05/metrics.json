@@ -1,0 +1,16 @@
+{
+  "task": "vsibench",
+  "count": 5130,
+  "limited": false,
+  "metrics": {
+    "overall": 51.350744895410756,
+    "object_counting": 63.823008849557525,
+    "object_size_estimation": 63.90346274921301,
+    "room_size_estimation": 51.90972222222222,
+    "object_abs_distance": 40.03597122302158,
+    "object_rel_distance": 52.394366197183096,
+    "obj_appearance_order": 34.14239482200647,
+    "route_planning": 42.78350515463917,
+    "object_rel_direction": 61.813527945442964
+  }
+}
